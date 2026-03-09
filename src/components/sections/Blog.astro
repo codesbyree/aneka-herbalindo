@@ -1,0 +1,116 @@
+---
+import SectionHeader from "../ui/SectionHeader.astro";
+import Button from "../ui/Button.astro";
+
+const posts = [
+  {
+    category: "Wellness",
+    date: "Jun 12, 2024",
+    title: "10 Essential Herbs for Immune Support",
+    excerpt: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.",
+  },
+  {
+    category: "Ingredients",
+    date: "Jun 14, 2024",
+    title: "Understanding Adaptogens and Their Benefits",
+    excerpt: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.",
+  },
+  {
+    category: "Tips",
+    date: "Jun 15, 2024",
+    title: "Natural Detox: Daily Habits for optimal Health",
+    excerpt: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.",
+  },
+  {
+    category: "Energy",
+    date: "Jun 17, 2024",
+    title: "Say Goodbye to Sluggishness with Natural Extracts",
+    excerpt: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.",
+  },
+  {
+    category: "Sleep",
+    date: "Jun 18, 2024",
+    title: "The Best Herbal Remedies for Deep, Restful Sleep",
+    excerpt: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.",
+  },
+  {
+    category: "Wellness",
+    date: "Jun 20, 2024",
+    title: "Incorporating Herbal Supplements Into Your Routine",
+    excerpt: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.",
+  },
+];
+---
+
+<section class="py-24 bg-[#F4F7F1]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col md:flex-row justify-between items-end gap-10 mb-16">
+      <SectionHeader subtitle="Blog" title="Your Complete Guide to Natural Wellness" class="flex-1" />
+
+      <div class="flex items-center gap-6 pb-2">
+        <p class="text-gray-500 max-w-sm hidden lg:block text-sm">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore aliqua.
+        </p>
+        <Button href="#" variant="primary" class="whitespace-nowrap">Discover More</Button>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      {
+        posts.map((post) => (
+          <article class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-shadow group flex flex-col">
+            {/* Image Placeholder */}
+            <div class="h-60 bg-gray-300 relative overflow-hidden">
+              {/* Category Badge */}
+              <div class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm text-gray-800 text-xs font-bold px-3 py-1 rounded-full flex items-center gap-1.5">
+                <div class="w-1.5 h-1.5 rounded-full bg-[#71A511]" />
+                {post.category}
+              </div>
+              <div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur-sm text-gray-800 text-xs font-bold px-3 py-1.5 rounded-full flex items-center gap-1.5 shadow-sm">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="w-3.5 h-3.5 text-[#71A511]"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
+                  />
+                </svg>
+                {post.date}
+              </div>
+            </div>
+
+            <div class="p-8 flex flex-col flex-1">
+              <h3 class="text-xl font-bold text-gray-900 mb-4 leading-snug group-hover:text-[#71A511] transition-colors line-clamp-2">
+                <a href="#">{post.title}</a>
+              </h3>
+              <p class="text-gray-500 text-sm mb-6 flex-1 line-clamp-3">{post.excerpt}</p>
+
+              <a
+                href="#"
+                class="inline-flex items-center text-sm font-bold text-[#253A23] hover:text-[#71A511] transition-colors pb-1 border-b-2 border-[#71A511] w-max"
+              >
+                Read More
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="w-4 h-4 ml-1"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</section>

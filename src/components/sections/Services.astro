@@ -1,0 +1,87 @@
+---
+import SectionHeader from "../ui/SectionHeader.astro";
+
+const services = [
+  {
+    title: "Peningkat Daya Tahan Tubuh",
+    description:
+      "Memperkuat sistem imun secara alami untuk melindungi tubuh dari serangan virus dan radikal bebas setiap hari.",
+    icon: `<svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>`,
+    img: "/images/old-couple.webp",
+  },
+  {
+    title: "Kesejahteraan Sehari-hari",
+    description:
+      "Menjaga keseimbangan fungsi organ tubuh agar Anda tetap bugar dan produktif dalam menjalankan aktivitas rutin.",
+    icon: `<svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" /></svg>`,
+    img: "/images/black-woman.webp",
+  },
+  {
+    title: "Energi & Fokus",
+    description:
+      "Optimalkan stamina dan konsentrasi mental dengan nutrisi herbal yang membantu mengurangi kelelahan berlebih.",
+    icon: `<svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064" /></svg>`,
+    img: "/images/man-gym.webp",
+  },
+  {
+    title: "Kesehatan Pencernaan",
+    description:
+      "Solusi herbal untuk melancarkan sistem pencernaan, mengatasi kembung, dan memaksimalkan penyerapan nutrisi.",
+    icon: `<svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10l-2 1m0 0l-2-1m2 1v2.5M20 7l-2 1m2-1l-2-1m2 1v2.5M14 4l-2-1-2 1M4 7l2-1M4 7l2 1M4 7v2.5M12 21l-2-1m2 1l2-1m-2 1v-2.5M6 18l-2-1v-2.5M18 18l2-1v-2.5" /></svg>`,
+    img: "/images/belly.webp",
+  },
+  {
+    title: "Dukungan Tidur Berkualitas",
+    description:
+      "Membantu menenangkan sistem saraf dan meredakan stres untuk mendapatkan istirahat malam yang lebih dalam.",
+    icon: `<svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" /></svg>`,
+    img: "/images/woman-sleeping.webp",
+  },
+  {
+    title: "Program Detoksifikasi Herbal",
+    description:
+      "Proses pembersihan racun dalam tubuh secara menyeluruh menggunakan ekstrak tumbuhan dengan sifat antibakteri.",
+    icon: `<svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" /></svg>`,
+    img: "/images/detox.webp",
+  },
+];
+---
+
+<section class="py-24 bg-[#F4F7F1]" id="layanan">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col items-center justify-center text-center max-w-2xl mx-auto mb-16">
+      <SectionHeader
+        align="center"
+        subtitle="Solusi"
+        title="Solusi Ekstrak Herbal Premium"
+        description="Jelajahi berbagai spesialisasi kami. Pilihan herbal yang diformulasikan untuk mengembalikan vitalitas dan mengatasi beragam tantangan kesehatan modern dengan kekuatan murni dari alam."
+      />
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      {
+        services.map((service) => (
+          <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-shadow group">
+            {/* Card Header (Green) */}
+            <div class="bg-[#928653] text-white p-4 flex items-center gap-3">
+              <div class="shrink-0" set:html={service.icon} />
+              <h3 class="font-semibold text-sm">{service.title}</h3>
+            </div>
+
+            {/* Image Placeholder */}
+            <div class="h-48 bg-gray-300 w-full relative overflow-hidden">
+              {/* Overlay for hover effect */}
+              <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-300 z-20" />
+              <img src={service.img} alt="" class="absolute to-0 left-0 w-full h-full object-cover z-10" />
+            </div>
+
+            {/* Content */}
+            <div class="p-6">
+              <p class="text-gray-500 text-sm leading-relaxed">{service.description}</p>
+            </div>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>

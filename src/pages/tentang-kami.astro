@@ -1,0 +1,283 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Header from "../components/sections/Header.astro";
+import Footer from "../components/sections/Footer.astro";
+import Button from "../components/ui/Button.astro";
+import PageTopBanner from "../components/sections/PageTopBanner.astro";
+---
+
+<Layout title="Tentang Kami - Aneka Herbalindo">
+  <Header />
+  <PageTopBanner />
+
+  <!-- from this down too boring -->
+  <main class="pt-30 md:pt-50 lg:pt-70 min-h-screen bg-[#F4F7F1]">
+    {/* Page Header / About Section */}
+    <div class="py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-4xl mx-auto">
+          <h1 class="text-4xl md:text-5xl font-bold text-[#253A23] mb-4">Tentang Aneka Herbalindo</h1>
+          <h2 class="text-2xl font-semibold text-[#71A511] mb-8">
+            Menghubungkan Kebaikan Alam dengan Kehidupan Modern
+          </h2>
+          <p class="text-gray-600 mb-6 leading-relaxed">
+            Di Aneka Herbalindo, kami percaya bahwa alam telah menyediakan segala yang dibutuhkan tubuh untuk mencapai
+            kesehatan optimal. Berawal dari dedikasi terhadap kekayaan hayati Indonesia dan resep herbal tradisional,
+            kami hadir sebagai mitra terpercaya dalam penyediaan ekstrak herbal berkualitas tinggi.
+          </p>
+          <p class="text-gray-600 leading-relaxed">
+            Kami berkomitmen untuk mentransformasi tanaman obat pilihan menjadi solusi kesehatan yang praktis, efektif,
+            dan aman dikonsumsi oleh masyarakat modern tanpa menghilangkan kemurnian zat alaminya.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    {/* Mission Section */}
+    <section class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+          <h2 class="text-3xl font-bold text-[#253A23] mb-4">Misi Kami</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-8">
+          <div class="bg-gray-50 rounded-2xl p-8 hover:bg-[#F4F7F1] transition-colors border border-gray-100">
+            <div class="w-12 h-12 rounded-xl bg-[#71A511]/10 flex items-center justify-center mb-6">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-6 h-6 text-[#71A511]"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                ><path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
+                ></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Kualitas Tanpa Kompromi</h3>
+            <p class="text-gray-600 leading-relaxed text-sm">
+              Mengolah bahan baku pilihan dengan standar ekstraksi terbaik untuk menjaga kandungan aktif tanaman.
+            </p>
+          </div>
+          <div class="bg-gray-50 rounded-2xl p-8 hover:bg-[#F4F7F1] transition-colors border border-gray-100">
+            <div class="w-12 h-12 rounded-xl bg-[#71A511]/10 flex items-center justify-center mb-6">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-6 h-6 text-[#71A511]"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                ><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"
+                ></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Inovasi Berkelanjutan</h3>
+            <p class="text-gray-600 leading-relaxed text-sm">
+              Terus mengembangkan riset herbal untuk menghadirkan solusi kesehatan yang relevan dengan kebutuhan zaman.
+            </p>
+          </div>
+          <div class="bg-gray-50 rounded-2xl p-8 hover:bg-[#F4F7F1] transition-colors border border-gray-100">
+            <div class="w-12 h-12 rounded-xl bg-[#71A511]/10 flex items-center justify-center mb-6">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-6 h-6 text-[#71A511]"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                ><path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"
+                ></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Kesehatan Alami</h3>
+            <p class="text-gray-600 leading-relaxed text-sm">
+              Mengedukasi dan mengajak masyarakat untuk kembali ke pola hidup sehat melalui kebaikan bahan-bahan alam.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 bg-[#F4F7F1]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <h2 class="text-3xl font-bold text-[#253A23] mb-4">Mengapa Memilih Ekstrak Kami?</h2>
+          <p class="text-gray-600">
+            Kami memahami bahwa setiap individu memiliki kebutuhan kesehatan yang berbeda. Itulah mengapa portofolio
+            produk kami dirancang secara spesifik:
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 lg:gap-8">
+          <div class="bg-white rounded-2xl p-8 shadow-sm border border-gray-100">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-orange-50 flex items-center justify-center shrink-0">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="w-6 h-6 text-orange-500"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  ><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"
+                  ></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-xl font-bold text-gray-900 mb-2">Vitalitas & Energi</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">
+                  Solusi alami melalui Ginseng, Pasak Bumi, dan Purwaceng untuk performa tubuh yang prima.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-8 shadow-sm border border-gray-100">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center shrink-0">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="w-6 h-6 text-blue-500"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  ><path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
+                  ></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-xl font-bold text-gray-900 mb-2">Pemulihan & Imunitas</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">
+                  Mempercepat penyembuhan dengan ekstrak Gabus serta memperkuat benteng tubuh dengan Jamur Lingzhi dan
+                  Sambiloto.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-8 shadow-sm border border-gray-100">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-green-50 flex items-center justify-center shrink-0">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="w-6 h-6 text-green-500"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  ><path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"
+                  ></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-xl font-bold text-gray-900 mb-2">Kesehatan Pencernaan & Pernapasan</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">
+                  Kehangatan Jahe Merah dan Bunga Lawang untuk kenyamanan tubuh setiap hari.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-8 shadow-sm border border-gray-100">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-pink-50 flex items-center justify-center shrink-0">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="w-6 h-6 text-pink-500"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  ><path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"
+                  ></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-xl font-bold text-gray-900 mb-2">Dukungan Keluarga</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">
+                  Membantu fase penting kehidupan, mulai dari melancarkan ASI dengan Daun Katuk hingga menjaga kesehatan
+                  hormon melalui Tribulus.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- from this up is too boring -->
+
+    {/* CTA inline */}
+    <section class="py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-[#928653] rounded-[2.5rem] overflow-hidden relative shadow-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-2">
+            {/* Images Column */}
+            <div class="relative grid grid-cols-2 gap-4 p-4 lg:p-8 shrink-0 min-h-[300px] lg:min-h-[400px]">
+              <div class="bg-gray-300 rounded-3xl overflow-hidden h-full relative">
+                <img
+                  src="/images/happy-couple.webp"
+                  alt=""
+                  class="w-full h-full object-cover absolute top-0 left-0 z-10"
+                />
+              </div>
+              <div class="grid grid-rows-2 gap-4 h-full">
+                <div class="bg-gray-300 rounded-2xl overflow-hidden relative">
+                  <img
+                    src="/images/mature-man.webp"
+                    alt=""
+                    class="w-full h-full object-cover absolute top-0 left-0 z-10"
+                  />
+                </div>
+                <div class="bg-gray-300 rounded-2xl overflow-hidden relative">
+                  <img
+                    src="/images/group-running.webp"
+                    alt=""
+                    class="w-full h-full object-cover absolute top-0 left-0 z-10"
+                  />
+                </div>
+              </div>
+            </div>
+
+            {/* Content Column */}
+            <div class="p-10 pl-5 lg:pl-8 lg:p-16 flex flex-col justify-center">
+              <h2 class="text-4xl lg:text-4xl font-bold text-white mb-6 leading-tight">
+                Siap Menghadirkan Kebaikan Alam dalam Genggaman Anda?
+              </h2>
+              <p class="text-white/90 mb-10 max-w-lg leading-relaxed">
+                Jangan biarkan kesehatan Anda menunggu. Bergabunglah dengan ribuan pelanggan yang telah mempercayakan
+                vitalitas dan pemulihan mereka pada ekstrak herbal terbaik dari Aneka Herbalindo.
+              </p>
+              <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4">
+                <Button href="#" variant="white" class="w-max text-[#71A511] font-bold gap-2">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"
+                    ></path>
+                  </svg>
+                  <span>Konsultasi Sekarang</span>
+                </Button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>

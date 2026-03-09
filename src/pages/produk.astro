@@ -1,0 +1,134 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Header from "../components/sections/Header.astro";
+import Footer from "../components/sections/Footer.astro";
+import CtaBanner from "../components/sections/CtaBanner.astro";
+import PageTopBanner from "../components/sections/PageTopBanner.astro";
+
+const products = [
+  {
+    name: "Ginseng",
+    image: "/images/products/ginseng.webp",
+    description: "Meningkatkan energi, daya tahan tubuh, dan mengurangi stres secara alami.",
+  },
+  {
+    name: "Baizhu",
+    image: "/images/products/bai-zhu.webp",
+    description: "Mendukung kesehatan pencernaan, atasi kembung, dan jaga vitalitas harian.",
+  },
+  {
+    name: "Szechuan Lovage",
+    image: "/images/products/szechuan-lovage.webp",
+    description: "Melancarkan sirkulasi darah serta meredakan nyeri otot dan sakit kepala.",
+  },
+  {
+    name: "Gabus",
+    image: "/images/products/gabus.webp",
+    description: "Kaya albumin untuk mempercepat penyembuhan luka dan keseimbangan cairan.",
+  },
+  {
+    name: "Daun Katuk",
+    image: "/images/products/daun-katuk.webp",
+    description: "Secara alami meningkatkan produksi dan kualitas ASI bagi ibu menyusui.",
+  },
+  {
+    name: "Pasak Bumi",
+    image: "/images/products/pasak-bumi.webp",
+    description: "Meningkatkan stamina, vitalitas pria, dan menjaga kebugaran tubuh.",
+  },
+  {
+    name: "Purwaceng",
+    image: "/images/products/purwaceng.webp",
+    description: "Herbal khusus untuk meningkatkan gairah, energi, dan kesehatan reproduksi.",
+  },
+  {
+    name: "Tribulus",
+    image: "/images/products/tribulus.webp",
+    description: "Menjaga keseimbangan hormon, massa otot, dan ketahanan fisik.",
+  },
+  {
+    name: "Jahe Merah",
+    image: "/images/products/red-ginger.webp",
+    description: "Menghangatkan tubuh, meredakan masuk angin, dan anti-peradangan sendi.",
+  },
+  {
+    name: "Pinang",
+    image: "/images/products/pinang.webp",
+    description: "Memelihara kesehatan mulut, gigi, dan mengatasi masalah pencernaan.",
+  },
+  {
+    name: "Bunga Lawang",
+    image: "/images/products/star-anise.webp",
+    description: "Melegakan pernapasan, meredakan batuk, dan bersifat antibakteri alami.",
+  },
+  {
+    name: "Cabe Jawa",
+    image: "/images/products/cabe-jawa.webp",
+    description: "Meredakan pegal linu, menambah nafsu makan, dan menjaga kebugaran.",
+  },
+  {
+    name: "Jamur Lingzhi",
+    image: "/images/products/jamur-lingzhi.webp",
+    description: "Meningkatkan imun, melawan radikal bebas, dan menjaga kesehatan liver.",
+  },
+  {
+    name: "Legundi",
+    image: "/images/products/legundi.webp",
+    description: "Solusi alami pereda batuk, asma, dan menjaga kesehatan pernapasan.",
+  },
+  {
+    name: "Sambiloto",
+    image: "/images/products/sambiloto.webp",
+    description: "Antibiotik alami untuk penurun demam dan penyeimbang gula darah.",
+  },
+];
+---
+
+<Layout title="Produk - Aneka Herbalindo">
+  <Header />
+  <PageTopBanner />
+
+  <main class="pt-30 md:pt-50 lg:pt-70 pb-24 bg-[#F4F7F1] min-h-screen">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <h1 class="text-4xl md:text-5xl font-bold text-[#253A23] mb-6">Produk Kami</h1>
+        <p class="text-gray-600">
+          Koleksi lengkap ekstrak herbal premium kami, diformulasikan khusus dengan bahan-bahan alami pilihan untuk
+          mendukung kesehatan dan vitalitas Anda.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-8 xl:gap-4">
+        {
+          products.map((product) => (
+            <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group flex flex-col hover:-translate-y-1 relative">
+              <div class="absolute top-3 right-3 bg-[#71A511]/90 backdrop-blur-sm text-white text-[10px] font-bold px-3 py-1.5 rounded-full z-10 shadow-sm">
+                100% ALAMI
+              </div>
+              {/* Image Placeholder */}
+              <div class="h-64 sm:h-72 bg-gray-100 w-full relative overflow-hidden flex items-center justify-center transition-colors">
+                <img
+                  src={product.image}
+                  alt={product.name}
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
+                />
+                <div class="absolute inset-0 bg-black/5 group-hover:bg-transparent transition-colors duration-300" />
+              </div>
+
+              {/* Content */}
+              <div class="p-6 grow flex flex-col gap-2 bg-white relative z-20">
+                <h3 class="font-bold text-lg text-[#253A23] group-hover:text-[#71A511] transition-colors">
+                  {product.name}
+                </h3>
+                <p class="font-normal text-sm text-gray-500 leading-relaxed line-clamp-3">{product.description}</p>
+              </div>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </main>
+
+  <CtaBanner />
+  <Footer />
+</Layout>

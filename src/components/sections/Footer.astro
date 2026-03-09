@@ -1,0 +1,140 @@
+<footer class="bg-[#2b2819] text-gray-300 pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-12">
+      {/* Brand - takes 4 columns on large screens */}
+      <div class="space-y-4">
+        <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-[#71A511] flex items-center justify-center">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="w-5 h-5 text-white"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              ><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+            </svg>
+          </div>
+          <span class="font-bold text-xl tracking-tight text-white">Aneka Herbalindo</span>
+        </div>
+        <p class="text-sm text-gray-400">
+          Misi kami adalah menyediakan suplemen herbal murni dan berkualitas tinggi untuk mengoptimalkan kesehatan serta
+          vitalitas harian Anda secara alami.
+        </p>
+
+        <div class="flex gap-4 mt-10">
+          <a
+            href="#"
+            class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#928653] text-white transition-colors"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"
+              ><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+          </a>
+          <a
+            href="#"
+            class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#928653] text-white transition-colors"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"
+              ><path
+                d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5 0-.27-.02-.54-.06-.8l-.04-.8A7.72 7.72 0 0 0 23 3z"
+              ></path>
+            </svg>
+          </a>
+          <a
+            href="#"
+            class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#928653] text-white transition-colors"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"
+              ><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path
+                d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"
+              ></line>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      {/* Links, Address, & Contact Container - takes 8 columns on large screens split into 3 */}
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+        {/* Quick Links */}
+        <div>
+          <h4 class="text-white font-semibold mb-6">Tautan Cepat</h4>
+          <ul class="space-y-3">
+            {
+              [
+                { name: "Beranda", href: "/" },
+                { name: "Tentang Kami", href: "/tentang-kami" },
+                { name: "Produk", href: "/produk" },
+              ].map((link) => (
+                <li>
+                  <a href={link.href} class="text-gray-400 hover:text-[#928653] text-sm transition-colors">
+                    {link.name}
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+
+        {/* Contact & Address */}
+        <div>
+          <h4 class="text-white font-semibold mb-6">Kontak dan Alamat</h4>
+          <div class="space-y-4">
+            <span class="flex items-start gap-3 text-sm text-gray-400">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-5 h-5 text-[#928653] shrink-0 mt-0.5"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                ><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>753 Pinney Meadows,<br />West Kennedy</span>
+            </span>
+            <span class="flex items-center gap-3 text-sm text-gray-400">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-5 h-5 text-[#928653] shrink-0"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                ><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline
+                  points="22,6 12,13 2,6"></polyline>
+              </svg>
+              contact@anekaherbalindo.com
+            </span>
+            <span class="flex items-center gap-3 text-sm text-gray-400">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-5 h-5 text-[#928653] shrink-0"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                ><path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                ></path>
+              </svg>
+              (297) 555-0112
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    {/* Bottom Bar */}
+    <div class="pt-8 border-t border-white/10 flex flex-col md:flex-row items-center gap-4 text-xs text-gray-500">
+      <p>© {new Date().getFullYear()} Aneka Herbalindo - Hak Cipta Dilindungi Undang-Undang</p>
+      <span class="w-1 h-1 rounded-full bg-gray-500"></span>
+      <p>
+        Design oleh <a
+          href="#"
+          class="hover:text-[#71A511] transition-colors underline decoration-white/20 underline-offset-2">Bahri</a
+        >
+      </p>
+    </div>
+  </div>
+  {/* Green grass texture overlay block could go here if needed, but keeping it solid dark for now as base */}
+</footer>

@@ -1,0 +1,61 @@
+---
+interface Props {
+  href?: string;
+  variant?: "primary" | "secondary" | "outline" | "white";
+  class?: string;
+  type?: "button" | "submit" | "reset";
+  icon?: boolean;
+}
+
+const { href, variant = "primary", class: className = "", type = "button", icon = false } = Astro.props;
+
+const baseStyles =
+  "inline-flex items-center justify-center font-semibold rounded-full transition-colors duration-200 px-6 py-3 text-sm";
+
+const variants = {
+  primary: "bg-[#928653] hover:bg-[#a79959] text-white shadow-md shadow-[#71A511]/30",
+  secondary: "bg-[#253A23] hover:bg-[#1A2A19] text-white",
+  outline: "border border-gray-300 text-gray-700 hover:bg-gray-50",
+  white: "bg-white text-gray-900 border border-gray-100 shadow-sm hover:shadow",
+};
+---
+
+{
+  href ? (
+    <a href={href} class:list={[baseStyles, variants[variant], className]}>
+      <slot />
+      {icon && (
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          class="w-4 h-4 ml-2"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M5 12h14M12 5l7 7-7 7" />
+        </svg>
+      )}
+    </a>
+  ) : (
+    <button type={type} class:list={[baseStyles, variants[variant], className]}>
+      <slot />
+      {icon && (
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          class="w-4 h-4 ml-2"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M5 12h14M12 5l7 7-7 7" />
+        </svg>
+      )}
+    </button>
+  )
+}
